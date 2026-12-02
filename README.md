@@ -1,4 +1,5 @@
-# ComputerAsAMedium
-### This is a repo for the Computer As A Medium Fall 2026.
-### Group Name: [Your Group Name Here]
-### Group Members: [Julianna Walker,Alyx C]
+week 13
+Alyx Castro Worked on Health Pack Changes and Enemy Disable script
+link to video- [Link to the DevLog](https://youtu.be/PlWP7glnvLA)
+Julianna worked on NPC Dialogue
+link to video-
