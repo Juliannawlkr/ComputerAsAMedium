@@ -1,5 +1,4 @@
-week 13
-Alyx Castro Worked on Health Pack Changes and Enemy Disable script
-link to video- [Link to the DevLog](https://youtu.be/PlWP7glnvLA)
-Julianna worked on NPC Dialogue
-link to video-
+# Computer as a Medium
+### This is a repo for for the Computer as a Medium Fall 2026 class
+### Group Name [*still undecided*]
+### Group Members [Alyx Castro, Julliana W.]
